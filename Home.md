@@ -9,10 +9,9 @@ xrpc:
     enable: true
     port: 20001
   register:
-    redis:
-      host: 127.0.0.1
-      port: 6379
-      auth: root
+    nacos:
+      namespace: xxx
+      serveraddr: 127.0.0.1:8848
 ```
 provider提供者上标注@XrpcService注解 ，服务启动时会将该接口进行暴露
 ```java
@@ -36,10 +35,9 @@ xrpc:
     enable: false
     port: 20001
   register:
-    redis:
-      host: 127.0.0.1
-      port: 6379
-      auth: root
+    nacos:
+      namespace: 81d67530-c06d-451b-b295-51d1b121cf78
+      serveraddr: 175.24.165.137:8848
 ```
 
 消费者依赖注入提供者,使用@XrpcAutuwired标注 , 服务启动时会生成XrpcClient代理对象注入
