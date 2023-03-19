@@ -37,7 +37,7 @@ xrpc:
   register:
     nacos:
       namespace: 81d67530-c06d-451b-b295-51d1b121cf78
-      serveraddr: 175.24.165.137:8848
+      serveraddr: 127.0.0.1:8848
 ```
 
 消费者依赖注入提供者,使用@XrpcAutuwired标注 , 服务启动时会生成XrpcClient代理对象注入
